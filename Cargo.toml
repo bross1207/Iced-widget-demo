@@ -1,0 +1,22 @@
+[package]
+name = "iced-gallery"
+version = "0.1.0"
+edition = "2024"
+description = "A tour of the iced GUI toolkit: widgets, layout, themes, drawing and background work"
+
+[dependencies]
+iced = { version = "0.14.0", features = [
+    "canvas",
+    "image-without-codecs",
+    "svg",
+    "markdown",
+    "qr_code",
+    "highlighter",
+    "lazy",
+    "tokio",
+    "sipper",
+] }
+tokio = { version = "1.55.0", features = ["time"] }
+
+[profile.dev]
+opt-level = 1
