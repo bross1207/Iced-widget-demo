@@ -4,12 +4,30 @@ A tour of the [iced](https://iced.rs) GUI toolkit for Rust: its widgets, layout,
 themes, drawing and background work, in one app with a live theme switcher.
 Built against iced 0.14.
 
+**[Download for macOS](https://github.com/bross1207/Iced-widget-demo/releases/latest)**
+(Apple silicon, macOS 11 or newer)
+
 ![The Themes page](assets/themes.png)
+
+## Download
+
+1. Get `Iced-Gallery-<version>.dmg` from the
+   [latest release](https://github.com/bross1207/Iced-widget-demo/releases/latest).
+2. Open it and drag Iced Gallery into Applications.
+3. Start it from Launchpad or Spotlight.
+
+The app is signed with a Developer ID and notarized by Apple, so it opens
+with the usual "downloaded from the internet" prompt and nothing more. It
+needs no account or setup, and it does not use the network.
+
+There is no download for Intel Macs, Windows or Linux: on those, build it
+from source as below (needs [Rust](https://rustup.rs)).
 
 ## Run it
 
+From the project folder:
+
 ```sh
-cd ~/dev/iced-gallery
 cargo run --release
 ```
 
